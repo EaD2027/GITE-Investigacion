@@ -147,6 +147,21 @@ window.GITE_EQUIPO = [
     url: "https://ar.linkedin.com/in/prof-%C3%A1ngela-a-fari%C3%B1a-734b5820a"
   }
 ]
+  }
+    },
+  {
+    categoria: "externos",
+    nombre: "Mg. Lucie Nouviale",
+    rol: "Colaboradora externa",
+    perfil: "Es una profesional con formación de posgrado en Ciencias Humanas y Sociales, especializada en Ergonomía y actualmente doctoranda en Ciencias Humanas. Cuenta con experiencia nacional e internacional en docencia universitaria, gestión académica de posgrado, investigación y formación de profesionales. Su trayectoria se centra en el análisis de la actividad humana, el diseño de sistemas de trabajo, la formación basada en la práctica profesional y la integración de los factores humanos en proyectos tecnológicos. Sus áreas de interés académico incluyen la ergonomía cognitiva, la interacción entre las personas y la tecnología, y la aplicación de recursos tecnológicos en la formación profesional.",
+    areas: ["1", "2"],
+    foto: "assets/equipo/",
+    enlaces: [
+  {
+    texto: "LinkedIn",
+    url: "https://www.linkedin.com/in/lucie-nouviale-a49a3b46/"
+  }
+]
   },
 ]
 

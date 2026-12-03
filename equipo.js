@@ -155,7 +155,7 @@ window.GITE_EQUIPO = [
     rol: "Colaboradora externa",
     perfil: "Es una profesional con formación de posgrado en Ciencias Humanas y Sociales, especializada en Ergonomía y actualmente doctoranda en Ciencias Humanas. Cuenta con experiencia nacional e internacional en docencia universitaria, gestión académica de posgrado, investigación y formación de profesionales. Su trayectoria se centra en el análisis de la actividad humana, el diseño de sistemas de trabajo, la formación basada en la práctica profesional y la integración de los factores humanos en proyectos tecnológicos. Sus áreas de interés académico incluyen la ergonomía cognitiva, la interacción entre las personas y la tecnología, y la aplicación de recursos tecnológicos en la formación profesional.",
     areas: ["1", "2"],
-    foto: "assets/equipo/",
+    foto: "assets/equipo/lucie.jpg",
     enlaces: [
   {
     texto: "LinkedIn",

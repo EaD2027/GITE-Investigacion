@@ -154,3 +154,33 @@ body{font-size:15px}
 /* Cuarta tarjeta de producción personal */
 #publicaciones .insight-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:760px){#publicaciones .insight-grid{grid-template-columns:1fr}}
+
+
+/* GITE Research Hub | acceso desde navegación y proyectos (2026-12) */
+.nav .nav-hub{display:inline-flex;align-items:center;justify-content:center;gap:7px;border:1px solid #ded8ed;border-radius:8px;padding:11px 12px;color:var(--violet);background:#f1eef8;font-size:12px;font-weight:800;white-space:nowrap;transition:background .2s,border-color .2s}
+.nav .nav-hub:hover,.nav .nav-hub:focus-visible{background:#e7e0f5;border-color:#b9a9d8;color:#3d2e80}
+.nav .nav-hub svg{width:15px;height:15px;flex:none}
+.nav .nav-hub .hub-external{width:12px;height:12px}
+.hub-panel{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:clamp(24px,4vw,55px);align-items:center;margin-top:30px;padding:clamp(30px,4.5vw,55px);background:#242033;color:#fff;border-radius:14px;position:relative;overflow:hidden;box-shadow:0 14px 38px rgba(36,32,51,.13)}
+.hub-panel::after{content:"";position:absolute;right:-90px;top:-125px;width:310px;height:310px;border:1px solid rgba(183,163,240,.2);border-radius:50%;pointer-events:none}
+.hub-panel-copy,.hub-panel-action{position:relative;z-index:1}
+.hub-kicker{display:flex;align-items:center;gap:9px;font-size:11px;font-weight:800;letter-spacing:.14em;color:#c8bbec}
+.hub-kicker-icon{color:#ffb800;font-size:20px;line-height:1}
+.hub-panel h3{margin:19px 0 12px;font-size:clamp(29px,3.2vw,43px);line-height:1.15;letter-spacing:-.04em}
+.hub-panel h3 span{color:#cebdf9}
+.hub-lead{margin:0 0 12px;color:#fff;font-size:18px;line-height:1.5;font-weight:600}
+.hub-detail{max-width:610px;margin:0;color:#d4cfdf;line-height:1.7;font-size:14px}
+.hub-capabilities{display:flex;gap:8px;flex-wrap:wrap;margin-top:23px}
+.hub-capabilities span{font-size:11px;line-height:1.35;padding:7px 11px;border:1px solid rgba(230,220,255,.27);border-radius:20px;color:#e7dff8}
+.hub-panel-action{display:flex;align-items:center;flex-direction:column;gap:15px}
+.hub-symbol{display:grid;place-items:center;width:120px;height:120px;color:#bea9ee;opacity:.9}
+.hub-symbol svg{width:100%;height:100%}
+.hub-button{display:flex;align-items:center;justify-content:space-between;gap:18px;width:100%;padding:15px 17px;border-radius:8px;background:#fff;color:#29233c;font-weight:800;font-size:13px;transition:background .2s,transform .2s}
+.hub-button:hover,.hub-button:focus-visible{background:#eadfff;transform:translateY(-2px)}
+.hub-button span{font-size:20px}
+.hub-access-note{display:flex;align-items:center;justify-content:center;gap:7px;margin:0;color:#cbc4d8;font-size:11px;text-align:center}
+.hub-access-note svg{width:14px;height:14px;flex:none}
+@media(max-width:1160px) and (min-width:761px){.nav{gap:10px}.nav>a{font-size:11px}.nav .nav-hub{padding:10px 9px;font-size:11px}.brand img{width:125px;height:auto}.brand-caption{font-size:10px}}
+@media(max-width:900px) and (min-width:761px){.nav .nav-hub .hub-external{display:none}.nav .nav-hub{gap:4px}.brand-caption{display:none}.brand-divider{display:none}}
+@media(max-width:760px){.nav .nav-hub{display:flex;margin-top:10px;padding:14px 16px;font-size:14px}.hub-panel{grid-template-columns:1fr;padding:30px 25px;gap:20px}.hub-panel-action{align-items:stretch}.hub-symbol{display:none}.hub-access-note{justify-content:flex-start}.hub-panel h3{font-size:34px}.hub-lead{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.nav .nav-hub,.hub-button{transition:none}.hub-button:hover{transform:none}}
